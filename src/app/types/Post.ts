@@ -6,4 +6,5 @@ export type Post = {
   createdAt: string;
   name: string;
   profilePicture: string;
+  commentCount: number;
 };

@@ -33,7 +33,7 @@ export default function LoginForm() {
     }
   }
 
-  const borderColor = `border-gray-500`;
+  const borderColor = `border-gray-300`;
 
   return (
     <>
@@ -51,7 +51,7 @@ export default function LoginForm() {
       <form
         onSubmit={onSubmit}
         style={{ display: "grid", gap: 12 }}
-        className="p-4 rounded max-w-xl mx-auto mt-10 border border-gray-500"
+        className="p-4 mx-auto border border-gray-300 w-full"
       >
         <input
           type="email"

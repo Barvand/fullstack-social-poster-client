@@ -30,7 +30,7 @@ function Navigation() {
                   <span className="p-2">👋 {currentUser.username}</span>
                   <Link
                     className="border border-gray-500 rounded p-2"
-                    href="/profile"
+                    href={`/profile/${currentUser.id}`}
                   >
                     Profile
                   </Link>
